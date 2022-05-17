@@ -2,8 +2,7 @@
 |Sr.no.|Name of Member|Branch|Hobbies|Address|Photo|
 |------|--------------|------|-------|-------|-----|
 |1. |Prathamesh Pailwan|Bio-Medical|Gym Workout, Playing kabaddi|Sangli|
-|2. |Deepti Navalagi|Electrical and electronics |sketching, swimming,signing|Belagavi|
+|2. |Deepti Navalagi|Electrical and electronics |sketching, swimming,signing|Belagavi|![IMG_20220129_213021](https://user-images.githubusercontent.com/105493154/168876610-32579330-826e-45ef-8713-c43f672fb28b.jpg)
 |3. |Huzaifa Momin|Computer science|swimming,drawing,football|Raibag|![image](https://user-images.githubusercontent.com/105492921/168624083-2b8d7644-8131-4100-9234-e3c8db68221d.png)
-|4.|Vasu Gaur| Electronics and Communication |Table Tennis, Clash of Clans, Numismatics| Belgaum |![20220511_225318](https://user-images.githubusercontent.com/105493143/168875961-a90b95f8-f14f-4cd5-b1c4-949c1790b360.jpg)
 
 
