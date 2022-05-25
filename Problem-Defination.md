@@ -11,4 +11,10 @@
 |7.|should the machine be of low maintenance?|obviously yes|Function|
 |8.|do you want to install another feature?|yes|Function|
 |9.|How are you going to operatethemachine|by connecting it to mobile|Function|
-|10.|what extra featureswould you  like to be added|the name of the substance being mixed should appear|fundamental|
+|10.|what extra features would you  like to be added|the name of the substance being mixed should appear|fundamental|
+|11.|Then you have to increase your budget a little bit|Okay,but don't go above 3500Rs|Function|
+|12.|Do you want your device fixed or movable?|Yes,movable|Objective|
+|13.|Do you have any idea what your product should look like?|Yes|Function|
+|14.|How it should help the users?|Mix all the ingrediants properly|Objective|
+|15.|Should the machine be user friendly?|Yes|Objective|
+
