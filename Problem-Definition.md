@@ -19,7 +19,7 @@
 |15.|Should the machine be user friendly?|Yes|Objective|
 |16.|When are you expecting the machine to be delivered?|Within 3months|Constraint|
 |17.|How many types of spices should the machine mix?|4-5 types|Objective|
-|18.|Should the machine be made up stainless steel?|Obiviously yes|Function|
+|18.|Should the machine be made of stainless steel?|Obiviously yes|Function|
 |19.|Should the machine have any backup power supply?|Yes|Function|
 |20.|Should the machine be portable?|Yes|Function|
 
