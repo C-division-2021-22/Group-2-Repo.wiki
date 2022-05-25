@@ -7,3 +7,8 @@
 |3.|How much capacity should it fit in the machine?|700-800 gm|Function|
 |4.|where do you want to install the machine?|Hotels & bar|Function|
 |5.|How much is your budget?|Under 3000Rs|Constraint|
+|6.|do you want your product to be electrical or mechanical?|ELECTRICAL|Objective|
+|7.|should the machine be of low maintenance?|obviously yes|Function|
+|8.|do you want to install another feature?|yes|Function|
+|9.|How are you going to operatethemachine|by connecting it to mobile|Function|
+|10.|what extra featureswould you  like to be added|the name of the substance being mixed should appear|fundamental|
