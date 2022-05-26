@@ -1,5 +1,6 @@
-# Questions & Answers
-
+# Need Statement
+A hotel needs a spice mixing/barbeque spice mixing machine so that it can reduce time and manual effort.
+## 1.1 Question and Answers
 |Sr. No.|Questions|Answer|Objective/Function/Constraint|
 |-------|---------|------|-----------------------------|
 |1. |What kind of machine do you want?|Automatic mixing machine |Objective|
@@ -18,8 +19,26 @@
 |14.|How it should help the users?|Mix all the ingrediants properly|Objective|
 |15.|Should the machine be user friendly?|Yes|Objective|
 |16.|When are you expecting the machine to be delivered?|Within 3months|Constraint|
-|17.|How many types of spices should the machine mix?|4-5 types|Objective|
+|17.|How many types of spices should the machine mix?|4-5 types|Constraint|
 |18.|Should the machine be made of stainless steel?|Obiviously yes|Constraint|
 |19.|Should the machine have any backup power supply?|Yes|function|
 |20.|Should the machine be portable?|Yes|Function|
+## 1.2 Identify client's objective
+STEP 1:Prepare a list of design objectives
+|SI No.|Objective|
+|------|---------|
+|1.|The machine should be automatic|
+|2.|It should be installed in hotels and bars|
+|3.|The machine should be electrical|
+|4.|The machine should be movable|
+|5.|The machine should be efficient|
+|6.|The machine should be user friendly|
+## 1.3 Identify Function
+STEP 2:Prepare a list of design Function
+|SI No.|Function|
+|------|--------|
+|1.|
+
+
+
 
