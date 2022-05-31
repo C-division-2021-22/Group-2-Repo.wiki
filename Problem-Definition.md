@@ -41,6 +41,11 @@ STEP 2:Prepare a list of design Function
 |2.|Machine is going to be operated by connecting it to the Mobile|
 |3.|Machine should have backup power supply|
 |4.|Machine should be the portable|
+##1.3 Identify constraints 
+STEP 3:Prepare a list of design constraints
+|SI No.|Function|
+|------|--------|
+
 
 
 
