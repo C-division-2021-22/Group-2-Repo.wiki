@@ -37,8 +37,10 @@ STEP 1:Prepare a list of design objectives
 STEP 2:Prepare a list of design Function
 |SI No.|Function|
 |------|--------|
-|1.|
-
+|1.|Machine should be of load maintaince|
+|2.|Machine is going to be operated by connecting it to the Mobile|
+|3.|Machine should have backup power supply|
+|4.|Machine should be the portable|
 
 
 
