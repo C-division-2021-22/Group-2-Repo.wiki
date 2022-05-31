@@ -41,11 +41,20 @@ STEP 2:Prepare a list of design Function
 |2.|Machine is going to be operated by connecting it to the Mobile|
 |3.|Machine should have backup power supply|
 |4.|Machine should be the portable|
-##1.3 Identify constraints 
-STEP 3:Prepare a list of design constraints
-|SI No.|Function|
-|------|--------|
 
+##1.4Identify constraints
+STEP 3: Prepare a list of design constraints
+|SI No.|constraint|
+|------|--------|
+|1.| the maximum weight & size of the machine should be of 3kg weight & size 2ft"1.9ft"|
+|2.|the capacity of spices that should fit in the machine is of 700-800 gm|
+|3.|the budget of the machine should be Under 2000Rs|
+|4.| want new features installed|
+|5.|will increase  budget a little bit but don't go above 2500Rs|
+|6.|having an idea what the product should look like|
+|7.| expecting the machine to be delivered Within 3months|
+|8.| 4-5 types of spices should be mixed in the machine |
+|9.|the machine should  be made of stainless steel|
 
 
 
