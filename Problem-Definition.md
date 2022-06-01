@@ -34,7 +34,7 @@ STEP 1: Prepare a list of design objectives
 |5.|The machine should be efficient|
 |6.|The machine should be user friendly|
 ## 1.3 Identify Function
-STEP 2:Prepare a list of design Function
+STEP 2: Prepare a list of design Function
 |SI No.|Function|
 |------|--------|
 |1.|Machine should be of load maintaince|
