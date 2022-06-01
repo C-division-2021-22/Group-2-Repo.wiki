@@ -42,7 +42,7 @@ STEP 2:Prepare a list of design Function
 |3.|Machine should have backup power supply|
 |4.|Machine should be the portable|
 
-##1.4Identify constraints
+## 1.4Identify constraints
 STEP 3: Prepare a list of design constraints
 |SI No.|constraint|
 |------|--------|
