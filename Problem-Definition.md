@@ -24,7 +24,7 @@ A hotel needs a spice mixing/barbeque spice mixing machine so that it can reduce
 |19.|Should the machine have any backup power supply?|Yes|function|
 |20.|Should the machine be portable?|Yes|Function|
 ## 1.2 Identify client's objective
-STEP 1:Prepare a list of design objectives
+STEP 1: Prepare a list of design objectives
 |SI No.|Objective|
 |------|---------|
 |1.|The machine should be automatic|
