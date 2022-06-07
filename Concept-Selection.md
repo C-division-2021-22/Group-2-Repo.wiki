@@ -3,15 +3,15 @@
 # Pugh Chart
 |Design Objective|Weights|Prathamesh|Huzaif|Deepti|Vasu|Serving Machine|
 |----------------|-------|----------|------|------|----|---------------|
-|Aesthetics|4|
-|Cost|2|
-|Installation|1|
-|Saftey|9|
-|Easy to use|3|
-|Maintance|5|
-|Space|6|
-|Scoree(+)|30|
-|Score(-)|30|
-|Total|30|
+|Aesthetics|4|0|||+|Datum|
+|Cost|2|++|||+|Datum|
+|Installation|1|+|||+|Datum|
+|Saftey|9|0|||++|Datum|
+|Easy to use|3|++|||++|Datum|
+|Maintance|5|++|||+|Datum|
+|Space|6|+|||++|Datum|
+|Scoree(+)|30|||||0|
+|Score(-)|30|||||0|
+|Total|30|||
 
 
