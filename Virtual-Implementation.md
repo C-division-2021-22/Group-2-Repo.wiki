@@ -1,0 +1,1 @@
+3D Model image of the above selected design
